@@ -1,0 +1,26 @@
+<script>
+    const students =[
+        { name: "amit", marks: 85 },
+        { name: "riya", marks: 42 },
+        { name: "vikas", marks: 74 },
+        { name: "anu", marks: 30 },
+    ];
+    // foreach: har student ka naam print karo
+    students.forEach((student) => {
+        console.log(student.name);
+    });
+
+    // map: sabke naam capital mein naya array banao
+    const namesUpper = students.map((student) => {
+        return student.name.toUpperCase();
+    });
+
+    console.log(namesUpper);
+
+    //filter: sirf pass hue students chhano (marks > 40)
+    const passed = students.filter((student) => {
+        return student.marks > 40;
+    });
+
+    console.log(passed);
+</script>

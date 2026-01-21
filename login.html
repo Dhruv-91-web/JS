@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Login</h1>
+    <div>
+        <form>
+            Username:
+            <input type="text" name="" id="Username">
+            <br><br>
+            password:
+            <input type="password" name="" id="password">
+            <br><br>
+            <button onclick="login()">Login</button>
+        </form>
+    </div>
+
+    <script>
+        function login() 
+        {
+            // alert("hello login")
+            let uname = document.getElementById("username").value
+            let pass = document.getElementById("password").value
+
+            if (uname == "pn" && pass == 123) {
+                alert("welcome pn")
+            } else {
+                alert("username or password not match")
+            }
+        }
+    </script>
+</body>
+
+</html>

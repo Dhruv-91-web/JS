@@ -1,0 +1,36 @@
+<script>
+    //name in uppercase
+    const users =["amit", "riya", "vikas", "kiran"];
+    const result = users.map((name) => name.toUpperCase());
+        console.log(result);
+    
+
+    // square of numbers
+    const numbers =[2, 4, 6, 8];
+    const result1 = numbers.map((num) => num * num);
+        console.log(result1);
+
+
+        // filter even numbers
+        const numbers1 =[1, 2, 3, 4, 5, 6];
+        const result2 = numbers1.filter((num) => num % 2 === 0);
+        console.log(result2);
+    
+
+
+
+    // students passed
+
+    const students = [
+        { name: "amit", marks: 85 },
+        { name: "riya", marks: 42 },
+        { name: "anu", marks: 30 },
+    ];
+
+    const passed = students.filter((std) => std.marks > 40);
+    console.log(passed);
+
+
+
+    // names of passed students
+</script>
